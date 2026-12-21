@@ -84,7 +84,7 @@ const MISTAKES = [
     },
 ];
 
-export default function ITRMistakesPage() {
+function ITRMistakesContent() {
     return (
         <div>
             <PageHeader
@@ -156,3 +156,5 @@ export default function ITRMistakesPage() {
         </div>
     );
 }
+
+export default ITRMistakesContent;
